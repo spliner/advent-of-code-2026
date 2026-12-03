@@ -1,0 +1,9 @@
+# Normalize all text files to LF in the repo and in the working tree,
+# regardless of the user's core.autocrlf setting.
+* text=auto eol=lf
+
+# Explicitly binary files (never converted)
+*.png binary
+*.jpg binary
+*.gif binary
+*.exe binary
