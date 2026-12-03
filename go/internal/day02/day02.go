@@ -2,6 +2,7 @@ package day02
 
 import (
 	"strconv"
+	"unicode/utf8"
 )
 
 var waypoints = map[rune]int{
@@ -49,7 +50,7 @@ func Part2(input string) (string, error) {
 
 	from := 'r'
 	sum := 0
-	for range len(input) {
+	for range utf8.RuneCountInString(input) {
 		maxD := 0
 		dest := '\x00'
 		for to := range instructions {
