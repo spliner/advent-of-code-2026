@@ -9,6 +9,7 @@ import (
 	"aoc2026/internal/day01"
 	"aoc2026/internal/day02"
 	"aoc2026/internal/day03"
+	"aoc2026/internal/day04"
 )
 
 type solver func(string) (string, error)
@@ -20,6 +21,8 @@ var solvers = map[string]solver{
 	"2-2": day02.Part2,
 	"3-1": day03.Part1,
 	"3-2": day03.Part2,
+	"4-1": day04.Part1,
+	"4-2": day04.Part2,
 }
 
 func main() {
